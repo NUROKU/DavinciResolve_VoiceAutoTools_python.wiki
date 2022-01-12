@@ -4,21 +4,21 @@
 Davinci Resolveでソフトウェアトーク動画を作りやすくするためのスクリプト群
 
 今できること：
-・音声ファイルとの同期
-・Text+の自動配備
-・srtファイルの作成
+* 音声ファイルとの同期
+* Text+の自動配備
+* srtファイルの作成
 
 今できないけどやりたいこと：
-・fcpxmlファイルの作成
-・設定やファイル作成のGUI化
-・Reactorへの申請
+* fcpxmlファイルの作成
+* 設定やファイル作成のGUI化
+* Reactorへの申請
 
 ***
 
 ## ざっくりとした流れ
 
-* Compフォルダ配下のスクリプトからUsecase実行
-* UsecaseでConfigの取得とDomain配下のスクリプト実行
+1. Compフォルダ配下のスクリプトからUsecase実行
+1. UsecaseでConfigの取得とDomain配下のスクリプト実行
 
 ***
 
