@@ -19,11 +19,10 @@ Davinci Resolveでソフトウェアトーク動画を作りやすくするた�
 
 * Compフォルダ配下のスクリプトからUsecase実行
 * UsecaseでConfigの取得とDomain配下のスクリプト実行
-* Domainはドメインモデルのようなもの、EntityとかValueObjectが混在してる。
 
 ***
 
-## ざっくりとしたフォルダごとの説明
+## ざっくりとしたフォルダの説明
 
 * Scripts/Comp
 
@@ -31,7 +30,13 @@ DavinciResolveから実行するスクリプト群、UIの実装とUsecaseのス
 
 * Usecase
 
-1ファイル1役割、あくまでConfigの取得とDomain配下のスクリプトの実行のみ。
+1ファイル1役割、あくまで役割はConfigの取得とDomain配下のスクリプトの実行のみ。
 
-* 
+* Domain
+
+ドメインモデル、いろいろ混在してるからいつか整理したい
+
+* Config
+
+設定周りはここで管理、UIで設定を変更するとここのConfig.iniが更新される仕組みにしたい
 
