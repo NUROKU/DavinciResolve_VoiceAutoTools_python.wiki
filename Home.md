@@ -15,7 +15,7 @@ Davinci Resolveでソフトウェアトーク動画を作りやすくするた�
 
 ***
 
-## ざっくりとした流れ
+## スクリプトのざっくりとした流れ
 
 1. Compフォルダ配下のスクリプトからUsecase実行
 1. UsecaseでConfigの取得とDomain配下のスクリプト実行
@@ -40,3 +40,7 @@ DavinciResolveから実行するスクリプト群、UIの実装とUsecaseのス
 
 設定周りはここで管理、UIで設定を変更するとここのConfig.iniが更新される仕組みにしたい
 
+
+***
+
+連絡先Twitter：@nu_ro_ku
